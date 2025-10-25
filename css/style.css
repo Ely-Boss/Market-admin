@@ -1,0 +1,73 @@
+.mb-5vh {
+ margin-bottom: 5vh;
+}
+
+.h-50px {
+ height: 40px;
+}
+
+.px-10vh {
+ padding-left: 15vh;
+ padding-right: 15vh;
+}
+
+.mx-10vh {
+ margin-left: 10vh;
+ margin-right: 10vh;
+}
+
+.button-hover-1:hover {
+ transform: scale(1.03);
+ transition: 0.3s ease-in-out;
+}
+
+.align-item-center {
+ align-items: center;
+}
+
+.create-market-none {
+ display: none;
+}
+
+.text-underl {
+ text-decoration: underline;
+}
+
+.cursor-point {
+ cursor: pointer;
+}
+
+.animation-fade-out {
+ animation: fade-out forwards 0.5s ease-in-out;
+}
+.animation-fade-in{
+animation: fade-in forwards 0.5s ease-in-out;
+}
+
+@keyframes fade-out {
+ from {
+  transform: translateY(0vh);
+  opacity: 0.9;
+  visibility: visible;
+ }
+
+ to {
+  transform: translateY(10vh);
+  opacity: 0;
+  visibility: hidden;
+ }
+}
+
+@keyframes fade-in {
+ from {
+  transform: translateY(-20vh);
+  opacity: 0;
+  visibility: hidden;
+ }
+
+ to {
+  transform: translateY(0vh);
+  opacity: 100;
+  visibility: visible;
+ }
+}

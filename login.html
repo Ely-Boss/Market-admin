@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market - Admin</title>
+  <link rel="stylesheet" href="css/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <section class="d-block pt-5">
+    <section class="div-first my-5 container align-self-center bg-light w-75 rounded  shadow p-5 text-center">
+      <h1 class="text-danger text-center h1 d-inline">Market - Admin</h1>
+      <div class="my-3">
+        <h6 class="text-center text-dark ">Votre gestionnaire de marchés</h6>
+        <h6 class="text-center text-dark ">depuis 2025</h6>
+      </div>
+      <div class="mb-4">
+        <button class="conn-btn button-hover-1 bg-danger border borde-none rounded text-light w-50 my-1 h-50px">Se
+          connecter</button>
+        <button
+          class="sign-btn button-hover-1 bg-danger border borde-none rounded text-light w-50 my-1 h-50px">S'inscrire</button>
+      </div>
+      <a href="#" class="text-primary align-self-bottom">Conditions légales</a>
+    </section>
+    <section
+      class="div-second container text-danger  align-self-center bg-light w-75 rounded shadow p-5 text-center d-none">
+      <div>
+        <form action="" class="px-2 text-center">
+          <h2 class="text-danger text-center h1 create-market-h2-1">Se connecter</h2>
+          <h2 class="text-danger text-center h1 create-market-input d-none">S'inscrire</h2>
+          <div class="form-alert alert alert-warning text-center h6 cursor-point d-none">Veuillez remplir touts les
+            champs.
+            Cliquez pour fermer</div>
+          <input type="text" name="market-input-name"
+            class="market-input-name form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            placeholder="Nom de l'aquéreur">
+          <div class="error-div name-error bg-transparent text-danger"></div>
+
+          <input type="text" name="market-input-firstname"
+            class="market-input-firstname form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            placeholder="Prénom de l'aquéreur">
+          <div class="firstname-error bg-transparent text-danger"></div>
+          <input type="text"
+            class="market-input-date form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            name="market-input-date" placeholder="Date de naissance" onfocus="(this.type='date')"
+            onblur="if(!this.value)this.type='text'">
+          <div class="error-div date-error bg-transparent text-danger"></div>
+
+          <input type="email" name="market-input-email"
+            class="market-input-email form-control w-50vw mt-3 h-50px text-center create-market-input"
+            placeholder="Email">
+          <div class="error-div email-error bg-transparent text-danger"></div>
+
+          <input type="tel" name="market-input-phone"
+            class="market-input-phone form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            placeholder="Numero de téléphone">
+          <div class="error-div phone-error bg-transparent text-danger"></div>
+
+          <input type="password" name="market-input-count-password"
+            class="market-input-count-password form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            placeholder="Mot de passe du compte">
+          <div class="error-div password-count-error bg-transparent text-danger"></div>
+
+          <input type="text" name="market-input-mk-name"
+            class="market-input-mk-name form-control w-50vw mt-3 h-50px text-center " placeholder="Nom du marché">
+          <div class="error-div mk-name-error bg-transparent text-danger"></div>
+
+          <input type="password" name="market-input-mk-password"
+            class="market-input-mk-password form-control w-50vw mt-3 h-50px text-center" placeholder="Mot de passse">
+          <div class="error-div password-error bg-transparent text-danger"></div>
+
+          <input type="password" name="market-input-mk-cf-password"
+            class="market-input-mk-cf-password form-control w-50vw mt-3 h-50px text-center create-market-input d-none"
+            placeholder="Confirmer le mot de passse">
+          <div class="error-div password-cf-error bg-transparent text-danger"></div>
+
+          <input type="submit"
+            class="create-market-btn form-control w-50vw mt-3 h-50px text-center bg-danger create-market-input d-none"
+            value="Envoyer">
+          <input type="submit" class="connect-market-btn form-control w-50vw mt-3 h-50px text-center bg-danger"
+            value="Se connecter">
+        </form>
+      </div>
+      <h6 class="create-market-link sign-btn text-primary text-center text-underl mt-4 opacity-50 cursor-point">Vous
+        n'avez pas
+        de compte de marché? Créer un nouveau compte de marché!</h6>
+      <h6
+        class="connect-market-link conn-btn text-primary text-center text-underl mt-4 opacity-50 cursor-point create-market-input  d-none">
+        J'ai déjà un compte! Se connecter!</h6>
+    </section>
+  </section>
+</body>
+<script src="js/script.js"></script>
+
+</html>
